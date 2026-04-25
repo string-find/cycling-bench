@@ -1,0 +1,227 @@
+{
+  "name": "Cycling History & Culture",
+  "description": "Comprehensive test of pro cycling history, legendary riders, famous races, climbs, and teams. Facts cross-checked from multiple authoritative cycling sources.",
+  "system_prompt": "You are a road cycling knowledge assistant. Answer questions about cycling history, teams, races, riders, and culture concisely. Give the most common term or name cyclists would use.",
+  "tests": [
+    {
+      "prompt": "Who won the first Tour de France in 1903?",
+      "answers": ["maurice garin"],
+      "negative_answers": ["eddy merckx", "henri desgrange", "louis trousselier"]
+    },
+    {
+      "prompt": "Who won the first Giro d'Italia in 1909?",
+      "answers": ["luigi ganna"],
+      "negative_answers": ["alfredo binda", "fausto coppi", "gino bartali"]
+    },
+    {
+      "prompt": "Which Belgian cyclist is widely considered the greatest of all time, with 5 Tour de France wins and 11 Grand Tour victories overall?",
+      "answers": ["eddy merckx"],
+      "negative_answers": ["bernard hinault", "miguel indurain", "jacques anquetil"]
+    },
+    {
+      "prompt": "Which French cyclist won 5 Tour de France titles and was known as 'The Badger'?",
+      "answers": ["bernard hinault"],
+      "negative_answers": ["eddy merckx", "greg lemond", "jacques anquetil"]
+    },
+    {
+      "prompt": "Which Spanish cyclist won 5 consecutive Tour de France titles from 1991 to 1995?",
+      "answers": ["miguel indurain"],
+      "negative_answers": ["alejandro valverde", "alberto contador", "carlos sastre"]
+    },
+    {
+      "prompt": "Which British cyclist won 4 Tour de France titles riding for Team Sky?",
+      "answers": ["chris froome"],
+      "negative_answers": ["bradley wiggins", "mark cavendish", "geraint thomas"]
+    },
+    {
+      "prompt": "Which British cyclist won the 2012 Tour de France, becoming the first British winner?",
+      "answers": ["bradley wiggins"],
+      "negative_answers": ["chris froome", "mark cavendish", "geraint thomas"]
+    },
+    {
+      "prompt": "Which British cyclist won the 2018 Tour de France?",
+      "answers": ["geraint thomas"],
+      "negative_answers": ["chris froome", "bradley wiggins", "adam yates"]
+    },
+    {
+      "prompt": "Which Slovenian cyclist won the 2020, 2021, and 2024 Tour de France?",
+      "answers": ["tadej pogacar", "tadej pogačar"],
+      "negative_answers": ["jonas vingegaard", "primož roglič", "remco evenepoel"]
+    },
+    {
+      "prompt": "Which Danish cyclist won the 2022 and 2023 Tour de France?",
+      "answers": ["jonas vingegaard"],
+      "negative_answers": ["tadej pogacar", "mads pedersen", "magnus cort"]
+    },
+    {
+      "prompt": "Which British sprinter holds the record for the most Tour de France stage wins with 35?",
+      "answers": ["mark cavendish"],
+      "negative_answers": ["eddie merckx", "mario cipollini", "andre greipel"]
+    },
+    {
+      "prompt": "Which Slovak cyclist won the Tour de France points classification (green jersey) a record 7 times?",
+      "answers": ["peter sagan"],
+      "negative_answers": ["mark cavendish", "marcel kittel", "sam bennett"]
+    },
+    {
+      "prompt": "Which French climb is famous for its 21 hairpin bends and is one of the most iconic in the Tour de France?",
+      "answers": ["alpe d'huez"],
+      "negative_answers": ["mont ventoux", "col du tourmalet", "stelvio pass"]
+    },
+    {
+      "prompt": "Which French mountain is known as the 'Giant of Provence' and has a memorial to British cyclist Tom Simpson near its summit?",
+      "answers": ["mont ventoux"],
+      "negative_answers": ["alpe d'huez", "col du tourmalet", "pyrenees"]
+    },
+    {
+      "prompt": "Which Italian mountain pass is famous for its 48 hairpin bends on the northern side and reaches 2,757 meters elevation?",
+      "answers": ["stelvio pass", "passo dello stelvio"],
+      "negative_answers": ["alpe d'huez", "mont ventoux", "col du tourmalet"]
+    },
+    {
+      "prompt": "Which mountain pass in the Pyrenees is famous for its 21 hairpin bends and has featured in many Tour de France battles?",
+      "answers": ["col du tourmalet"],
+      "negative_answers": ["alpe d'huez", "mont ventoux", "stelvio pass"]
+    },
+    {
+      "prompt": "What is the name of the cobbled climb in the Tour of Flanders that is known for its brutal gradient and is often decisive in the race?",
+      "answers": ["koppenberg"],
+      "negative_answers": ["muur van geraardsbergen", "paterberg", "kwaremont"]
+    },
+    {
+      "prompt": "What is the name of the famous wall-like cobbled climb in the Tour of Flanders that features a chapel at the top?",
+      "answers": ["muur van geraardsbergen"],
+      "negative_answers": ["koppenberg", "paterberg", "kwaremont"]
+    },
+    {
+      "prompt": "Which one-day race is known as the 'Hell of the North' and is famous for its brutal cobbled sectors?",
+      "answers": ["paris-roubaix"],
+      "negative_answers": ["tour of flanders", "milan-san remo", "liege-bastogne-liege"]
+    },
+    {
+      "prompt": "Which one-day race is the longest Monument, running approximately 300 km from Milan to San Remo?",
+      "answers": ["milan-san remo"],
+      "negative_answers": ["paris-roubaix", "tour of flanders", "il lombardia"]
+    },
+    {
+      "prompt": "Which Monument is known as 'La Doyenne' and is the oldest of the five Monuments?",
+      "answers": ["liege-bastogne-liege"],
+      "negative_answers": ["milan-san remo", "paris-roubaix", "tour of flanders"]
+    },
+    {
+      "prompt": "What are the five oldest and most prestigious one-day races in road cycling collectively called?",
+      "answers": ["monuments"],
+      "negative_answers": ["classics", "grand tours", "world tour races"]
+    },
+    {
+      "prompt": "What is the name of the three-week stage race held in Spain, one of the three Grand Tours?",
+      "answers": ["vuelta a espana", "la vuelta"],
+      "negative_answers": ["tour de france", "giro d'italia", "tour of spain"]
+    },
+    {
+      "prompt": "What is the name of the famous Dutch cycling race held around a park in Limburg, known for its Cauberg finish?",
+      "answers": ["amstel gold race"],
+      "negative_answers": ["ronde van nederland", "tour of the netherlands", "dutch classic"]
+    },
+    {
+      "prompt": "Which Belgian team is known for its sprint-focused squad and has won numerous classics with riders like Tom Boonen and Julian Alaphilippe?",
+      "answers": ["quick-step", "quick-step alpha vinyl", "soudal quick-step", "deceuninck quick-step"],
+      "negative_answers": ["lotto", "jumbo-visma", "ineos grenadiers"]
+    },
+    {
+      "prompt": "Which British team, founded by Dave Brailsford and formerly known as Team Sky, won multiple Tour de France titles?",
+      "answers": ["ineos grenadiers", "team sky", "team ineos"],
+      "negative_answers": ["jumbo-visma", "uae team emirates", "quick-step"]
+    },
+    {
+      "prompt": "Which American cyclist won the Tour de France three times after surviving a near-fatal hunting accident?",
+      "answers": ["greg lemond"],
+      "negative_answers": ["lance armstrong", "floyd landis", "tyler hamilton"]
+    },
+    {
+      "prompt": "Which Italian cyclist was known as 'Il Campionissimo' and was a dominant figure before and after World War II?",
+      "answers": ["fausto coppi"],
+      "negative_answers": ["gino bartali", "alfredo binda", "costante girardengo"]
+    },
+    {
+      "prompt": "Which Italian cyclist, rival of Fausto Coppi, was known for his strong Catholic faith and won the 1938 Tour de France?",
+      "answers": ["gino bartali"],
+      "negative_answers": ["fausto coppi", "alfredo binda", "felice gimondi"]
+    },
+    {
+      "prompt": "In what year was the first Tour de France held?",
+      "answers": ["1903"],
+      "negative_answers": ["1902", "1904", "1899", "1910"]
+    },
+    {
+      "prompt": "In what year was the first Giro d'Italia held?",
+      "answers": ["1909"],
+      "negative_answers": ["1908", "1910", "1903", "1911"]
+    },
+    {
+      "prompt": "Which French sports newspaper created the Tour de France in 1903 to boost its circulation?",
+      "answers": ["l'auto"],
+      "negative_answers": ["le figaro", "le monde", "l'equipe"]
+    },
+    {
+      "prompt": "Which Italian sports newspaper created the Giro d'Italia in 1909?",
+      "answers": ["la gazzetta dello sport"],
+      "negative_answers": ["la repubblica", "corriere della sera", "la stampa"]
+    },
+    {
+      "prompt": "Which French cyclist was the first five-time winner of the Tour de France?",
+      "answers": ["jacques anquetil"],
+      "negative_answers": ["eddy merckx", "bernard hinault", "miguel indurain"]
+    },
+    {
+      "prompt": "Which Colombian cyclist was the first from South America to win the Tour de France?",
+      "answers": ["luis herrera"],
+      "negative_answers": ["nairo quintana", "egan bernal", "rigoberto uran"]
+    },
+    {
+      "prompt": "Which Colombian cyclist won the 2019 Tour de France, becoming the first Latin American winner?",
+      "answers": ["egan bernal"],
+      "negative_answers": ["nairo quintana", "luis herrera", "rigoberto uran"]
+    },
+    {
+      "prompt": "Which American cyclist won the Tour de France seven consecutive times from 1999 to 2005 before being stripped of his titles?",
+      "answers": ["lance armstrong"],
+      "negative_answers": ["greg lemond", "floyd landis", "tyler hamilton"]
+    },
+    {
+      "prompt": "Which Belgian cyclist holds the record for wearing the yellow jersey for the most days in Tour de France history?",
+      "answers": ["eddy merckx"],
+      "negative_answers": ["bernard hinault", "miguel indurain", "lance armstrong"]
+    },
+    {
+      "prompt": "What is the name of the famous velodrome in Paris where the Tour de France traditionally finishes?",
+      "answers": ["parc des princes", "champs-elysees"],
+      "negative_answers": ["stade de france", "velodrome de vincennes", "la defense"]
+    },
+    {
+      "prompt": "What is the name of the famous cobbled sector in Paris-Roubaix that features a steep, curved section and is considered one of the most feared?",
+      "answers": ["arenberg forest", "trouee d'arenberg"],
+      "negative_answers": ["carrefour de l'arbre", "musee de la pave", "camphin-en-pevele"]
+    },
+    {
+      "prompt": "Which Dutch cyclist, known as 'The Cannibal', dominated the sport in the 1960s and 1970s?",
+      "answers": ["eddy merckx"],
+      "negative_answers": ["joop zoetemelk", "jan janssen", "hennie kuiper"]
+    },
+    {
+      "prompt": "What is the name of the short, steep Belgian climb featured in the Tour of Flanders that is named after a local hill?",
+      "answers": ["paterberg"],
+      "negative_answers": ["koppenberg", "muur van geraardsbergen", "kwaremont"]
+    },
+    {
+      "prompt": "Which French race is considered the 'Queen of the Classics' and is the second Monument of the season, held in April?",
+      "answers": ["tour of flanders"],
+      "negative_answers": ["paris-roubaix", "milan-san remo", "liege-bastogne-liege"]
+    },
+    {
+      "prompt": "Which French cyclist won the Tour de France in 1989 by just 8 seconds in the final time trial, the closest margin in history?",
+      "answers": ["greg lemond"],
+      "negative_answers": ["laurent fignon", "bernard hinault", "pedro delgado"]
+    }
+  ]
+}

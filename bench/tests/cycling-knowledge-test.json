@@ -1,0 +1,217 @@
+{
+  "name": "Road Cycling Knowledge",
+  "description": "Comprehensive test of road cycling terminology, tactics, equipment, and culture. Facts cross-checked from multiple authoritative cycling sources.",
+  "system_prompt": "You are a road cycling knowledge assistant. You are given a description of a cycling term, tactic, piece of equipment, or concept and you need to give the correct name. If it has multiple names, give the most common term that road cyclists would use. Keep answers concise and to the point — do not include names of other unrelated concepts.",
+  "tests": [
+    {
+      "prompt": "What is the term for a cyclist who works for the team leader, fetching water, setting pace, and protecting them from wind?",
+      "answers": ["domestique"],
+      "negative_answers": ["sprinter", "GC rider", "team captain", "rouleur"]
+    },
+    {
+      "prompt": "What do you call a strong all-rounder who performs well on flat and rolling terrain but is not a pure sprinter or climber?",
+      "answers": ["rouleur"],
+      "negative_answers": ["puncheur", "climber", "sprinter", "domestique"]
+    },
+    {
+      "prompt": "What is the name of a rider who excels at short, steep climbs and explosive finishes on hilly terrain?",
+      "answers": ["puncheur"],
+      "negative_answers": ["rouleur", "climber", "sprinter", "time trialist"]
+    },
+    {
+      "prompt": "What is the French term for a climber, a rider who specializes in ascending mountains?",
+      "answers": ["grimpeur"],
+      "negative_answers": ["rouleur", "puncheur", "baroudeur"]
+    },
+    {
+      "prompt": "What is the term for a rider who is constantly attacking and trying to break away from the peloton?",
+      "answers": ["baroudeur"],
+      "negative_answers": ["domestique", "rouleur", "sprinter"]
+    },
+    {
+      "prompt": "What is the term for the main group of riders in a road race?",
+      "answers": ["peloton"],
+      "negative_answers": ["bunch", "pack", "field", "group"]
+    },
+    {
+      "prompt": "What is the term for riding closely behind another cyclist to reduce wind resistance?",
+      "answers": ["drafting"],
+      "negative_answers": ["slipstreaming", "tacking", "blocking"]
+    },
+    {
+      "prompt": "What is the term for a small group of riders who have broken away from the peloton?",
+      "answers": ["breakaway"],
+      "negative_answers": ["split", "gap", "attack group", "chase group"]
+    },
+    {
+      "prompt": "What do you call a line of riders taking turns at the front to share the workload against the wind?",
+      "answers": ["paceline", "through and off"],
+      "negative_answers": ["peloton", "echelon", "drafting"]
+    },
+    {
+      "prompt": "What is the name for the diagonal formation riders use when strong crosswinds hit the race?",
+      "answers": ["echelon"],
+      "negative_answers": ["paceline", "peloton", "formation", "breakaway"]
+    },
+    {
+      "prompt": "What is the term for a rider who leads out their teammate in the final meters of a sprint?",
+      "answers": ["lead-out man", "lead-out"],
+      "negative_answers": ["domestique", "sprinter", "pilot fish"]
+    },
+    {
+      "prompt": "What is the term for an aggressive acceleration to create separation from other riders?",
+      "answers": ["attack"],
+      "negative_answers": ["sprint", "break", "surge", "jump"]
+    },
+    {
+      "prompt": "What is the term for the sudden total loss of energy caused by glycogen depletion during a long ride?",
+      "answers": ["bonk", "hitting the wall"],
+      "negative_answers": ["cramping", "dehydration", "overtraining", "fatigue"]
+    },
+    {
+      "prompt": "What is the name of the support vehicle that follows the race to pick up riders who cannot finish?",
+      "answers": ["broom wagon", "sag wagon"],
+      "negative_answers": ["team car", "neutral service", "ambulance"]
+    },
+    {
+      "prompt": "What is the French term for a water bottle used by cyclists?",
+      "answers": ["bidon"],
+      "negative_answers": ["flask", "canteen", "bottle", "hydration pack"]
+    },
+    {
+      "prompt": "What is the name of the small bag of food handed to riders during a race?",
+      "answers": ["musette"],
+      "negative_answers": ["feed bag", "snack pack", "lunch box"]
+    },
+    {
+      "prompt": "What is the term for the padded insert in cycling shorts?",
+      "answers": ["chamois"],
+      "negative_answers": ["pad", "liner", "cushion", "gel insert"]
+    },
+    {
+      "prompt": "What is the yellow jersey in the Tour de France called in French?",
+      "answers": ["maillot jaune"],
+      "negative_answers": ["maglia gialla", "gelbes trikot", "maillot jaun"]
+    },
+    {
+      "prompt": "What is the Italian name for the pink jersey worn by the leader of the Giro d'Italia?",
+      "answers": ["maglia rosa"],
+      "negative_answers": ["maillot rose", "rosa trikot", "maglia rossa"]
+    },
+    {
+      "prompt": "What is the Spanish name for the red jersey worn by the leader of the Vuelta a España?",
+      "answers": ["maillot rojo"],
+      "negative_answers": ["maglia rossa", "maillot rouge", "red jersey"]
+    },
+    {
+      "prompt": "What is the name of the white jersey with red polka dots in the Tour de France, awarded for the mountains classification?",
+      "answers": ["polka dot jersey", "maillot à pois rouges"],
+      "negative_answers": ["king of the mountains jersey", "climber jersey", "mountain jersey"]
+    },
+    {
+      "prompt": "What is the name of the green jersey in the Tour de France, awarded for the points classification?",
+      "answers": ["green jersey", "maillot vert"],
+      "negative_answers": ["sprinter jersey", "points jersey", "maillot jaune"]
+    },
+    {
+      "prompt": "What is the name of the white jersey in the Tour de France, awarded to the best young rider?",
+      "answers": ["white jersey", "maillot blanc"],
+      "negative_answers": ["young rider jersey", "best rookie jersey", "maillot vert"]
+    },
+    {
+      "prompt": "What is the name of the device that changes gears on a road bike by moving the chain between different sized sprockets?",
+      "answers": ["derailleur"],
+      "negative_answers": ["shifter", "cassette", "chainring", "gearbox"]
+    },
+    {
+      "prompt": "What is the name of the complete set of components on a bike that includes shifters, derailleurs, brakes, and crankset?",
+      "answers": ["groupset", "group set"],
+      "negative_answers": ["drivetrain", "component group", "kit", "build"]
+    },
+    {
+      "prompt": "What is the name of the device that measures a cyclist's power output in watts?",
+      "answers": ["power meter"],
+      "negative_answers": ["heart rate monitor", "cadence sensor", "speedometer", "computer"]
+    },
+    {
+      "prompt": "What type of tire is glued directly onto the rim and is preferred by many professional racers for its ride quality?",
+      "answers": ["tubular", "tubular tire", "sew-up"],
+      "negative_answers": ["clincher", "tubeless", "folding tire"]
+    },
+    {
+      "prompt": "What type of tire has a bead that hooks onto the rim and uses an inner tube?",
+      "answers": ["clincher"],
+      "negative_answers": ["tubular", "tubeless", "folding tire"]
+    },
+    {
+      "prompt": "What is the term for a race against the clock where riders start individually or in teams?",
+      "answers": ["time trial", "contre-la-montre"],
+      "negative_answers": ["road race", "circuit race", "criterium", "stage race"]
+    },
+    {
+      "prompt": "What is the term for a short individual time trial held before a stage race begins?",
+      "answers": ["prologue"],
+      "negative_answers": ["opening stage", "time trial", "prelude", "warm-up"]
+    },
+    {
+      "prompt": "What is the name of the international governing body for professional cycling?",
+      "answers": ["UCI", "Union Cycliste Internationale"],
+      "negative_answers": ["WADA", "IOC", "ASO", "FIC"]
+    },
+    {
+      "prompt": "What is the term for the maximum time behind the stage winner that a rider can finish without being eliminated?",
+      "answers": ["time cut", "cut-off time"],
+      "negative_answers": ["time limit", "deadline", "grace period", "buffer"]
+    },
+    {
+      "prompt": "What is the term for a support person who provides massage, medical care, and food to riders?",
+      "answers": ["soigneur"],
+      "negative_answers": ["mechanic", "doctor", "nurse", "trainer"]
+    },
+    {
+      "prompt": "What is the term for the smooth, rounded handlebar shape commonly used on road bikes?",
+      "answers": ["drop bars", "drop handlebars"],
+      "negative_answers": ["flat bars", "aero bars", "bullhorn bars", "riser bars"]
+    },
+    {
+      "prompt": "What is the name of the front part of a bike that holds the fork and handlebars?",
+      "answers": ["head tube"],
+      "negative_answers": ["stem", "fork", "top tube", "down tube"]
+    },
+    {
+      "prompt": "What is the term for the ratio between the front chainring and rear cog that determines how hard or easy it is to pedal?",
+      "answers": ["gear ratio"],
+      "negative_answers": ["cadence", "power", "torque", "resistance"]
+    },
+    {
+      "prompt": "What is the term for the rate at which a cyclist pedals, measured in revolutions per minute?",
+      "answers": ["cadence"],
+      "negative_answers": ["speed", "power", "torque", "gear ratio"]
+    },
+    {
+      "prompt": "What is the name of the sharp, zigzag turn on a mountain road used to manage steep gradients?",
+      "answers": ["hairpin", "switchback", "hairpin bend"],
+      "negative_answers": ["corner", "turn", "bend", "curve"]
+    },
+    {
+      "prompt": "What is the term for the protective car that follows races and provides neutral mechanical support to all riders?",
+      "answers": ["neutral service"],
+      "negative_answers": ["team car", "broom wagon", "commissaire car"]
+    },
+    {
+      "prompt": "What is the term for a rider who specializes in sprint finishes and has explosive acceleration?",
+      "answers": ["sprinter"],
+      "negative_answers": ["climber", "rouleur", "domestique", "puncheur"]
+    },
+    {
+      "prompt": "What does GC stand for in cycling race standings?",
+      "answers": ["general classification"],
+      "negative_answers": ["grand champion", "group classification", "green classification"]
+    },
+    {
+      "prompt": "What is the term for a race official who enforces rules and can issue penalties?",
+      "answers": ["commissaire"],
+      "negative_answers": ["referee", "judge", "umpire", "steward"]
+    }
+  ]
+}
